@@ -1,1 +1,1 @@
-Open website
+Please see [[Open website]]
