@@ -1,7 +1,7 @@
 Welcome to the Community wiki!
 * [Support Documentation Site](http://support.autonomiq.ai/doc.html)
 * [Documentation 1](https://doc.autonomiq.ai/commands/) (Old)
-* [User Guide HTML](http://support.autonomiq.ai/assets/docs/User_Guide.html)
+* [User Guide HTML](http://support.autonomiq.ai/assets/docs/User_Guide.html) (V1.3)
 * [User Guide PDF](http://support.autonomiq.ai/assets/docs/Detailed_User_Guide.pdf)
 * [[AIQ Commands]] (new)
 
