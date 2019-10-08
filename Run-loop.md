@@ -8,10 +8,10 @@ Note: Draft content, not yet reviewed or verified.
 
 ###  usage 1
 
-  run ${click_button} for 5 times
+    run ${click_button} for 5 times
 
 ###  usage 2
 
-  run ${save_value} for all rows
+    run ${save_value} for all rows
 
 This command is useful when user should check same action but multiple time at one time This will shorten the length of test step obviously
