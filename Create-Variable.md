@@ -13,3 +13,4 @@ See video on [How to create a variable?](https://stage.loom.com/share/2a11f0b0af
 
 ### See also
 * [[Use Variable]]
+* [[Edit Test Case]]
