@@ -35,5 +35,6 @@ See video on [How to do something?](https://stage.loom.com/share/23c0f91f55574b9
 * [[Edit Flow]]
 * [[Create Project]]
 * [[Create Test Case]]
+* [[Edit Test Case]]
 * [[Create Variable]]
 
