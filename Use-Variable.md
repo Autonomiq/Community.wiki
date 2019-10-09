@@ -13,4 +13,5 @@ See video on [How to use the variable in a test case?](https://stage.loom.com/sh
 
 ### See also
 * [[Create Variable]]
+* [[Edit Test Case]]
 
