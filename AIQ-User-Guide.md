@@ -11,6 +11,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 * [[Create Project]]
 * [[Edit Project]]
 * [[Create Test Case]]
+* [[Edit Test Case]]
 * [[Execute Test Case]]
 * [[Record Test Case]]
 * [[Download Test Case]]
