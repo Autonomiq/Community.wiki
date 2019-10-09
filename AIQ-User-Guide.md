@@ -22,6 +22,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 * [[Use Variable]]
 * [[Create Flow]]
 * [[Use Flow]]
+* [[Edit Flow]]
 * [[Create Test Suite]]
 * [[Add Test Case to Test Suite]]
 * [[Organize Test Suite]]
