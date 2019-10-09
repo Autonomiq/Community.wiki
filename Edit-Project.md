@@ -24,7 +24,11 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 See video on [How to do something?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
 
 ### See also
+
 * [[Create Project]]
-* [[Create Variable]]
+* [[Edit Project]]
 * [[Create Test Case]] in a project
-* [[Execute Test Case]]
+* [[Move Test Case]] between projects
+* [[Create Test Suite]] in a project
+* [[Create Flow]] in a project
+* [[Create Variable]] in a project
