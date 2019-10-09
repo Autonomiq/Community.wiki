@@ -6,3 +6,23 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
+\---- Enter content of this article here.
+
+\---- Paragraph 1
+
+\---- Paragraph 2
+
+\---- Paragraph 3
+
+\---- Paragraph 4
+
+---
+
+\---- Provide video if you can
+
+See video on [How to do something?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
+
+### See also
+* [[Edit Project]]
+* [[Create Variable]]
+* [[Create Test Case]] in a project
