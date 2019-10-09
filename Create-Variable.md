@@ -1,5 +1,4 @@
 
 A variable is a value that can change, depending on conditions or on information passed during a generation.
 
-How to create a variable:
-https://stage.loom.com/share/2a11f0b0afae40f8b41b6e0ff4d46de2
+See video on [How to create a variable?](https://stage.loom.com/share/2a11f0b0afae40f8b41b6e0ff4d46de2)
