@@ -1,4 +1,11 @@
-Note: Draft content, not yet reviewed or verified.
+Back to [[AIQ Commands]] | [[Home]]
+
+---
+
+Note: **Draft content**, work in progress, not yet reviewed or verified.
+
+---
+
 
 During the execution of Test Case if new windows are opened this statement will allow to switch between them.
 
