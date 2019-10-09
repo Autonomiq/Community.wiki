@@ -1,4 +1,4 @@
-Variables:
+
 A variable is a value that can change, depending on conditions or on information passed during a generation.
 
 How to create a variable:
