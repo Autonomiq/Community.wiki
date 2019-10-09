@@ -24,16 +24,10 @@ See video on [How to do something?](https://stage.loom.com/share/23c0f91f55574b9
 
 ### See also
 
-* [[Create Test Case]]
-* [[Edit Test Case]]
-* [[Execute Test Case]]
-* [[Record Test Case]]
-* [[Download Test Case]]
-* [[Upload Test Case]]
-* [[Clone Test Case]]
-* [[Rename Test Case]]
-* [[Move Test Case]]
-* [[Add Test Case to Test Suite]]
 * [[Create Project]]
+* [[Edit Project]]
+* [[Create Test Case]]
+* [[Move Test Case]] between projects
+* [[Create Test Suite]]
+* [[Create Flow]]
 * [[Create Variable]]
-* [[Use Variable]]
