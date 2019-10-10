@@ -20,7 +20,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 \---- Provide video if you can
 
-See video on [How to Create a Project?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
+See video on [How to Create a Project?](https://www.loom.com/share/e222ce7a207544db9e57fb98e67db74c)
 
 ### See also
 
