@@ -24,6 +24,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 * [[Create Flow]]
 * [[Use Flow]]
 * [[Edit Flow]]
+* [[Copy Flow from one project to another]]
 * [[Create Test Suite]]
 * [[Add Test Case to Test Suite]]
 * [[Organize Test Suite]]
