@@ -22,7 +22,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 \---- Provide video if you can
 
-See video on [How to do something?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
+See video on [How to create a Test Case?](https://www.loom.com/share/0b2870d1c2784f918afb65ceb03761b4)
 
 ### See also
 
