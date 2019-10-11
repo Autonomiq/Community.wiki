@@ -21,7 +21,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 \---- Provide video if you can
 
-See video on [How to edit a Project?](https://www.loom.com/share/b86c0fa8317a4f9b88124aede50f5250)
+See video on [How to edit a Project?](https://www.loom.com/share/b4c2c2ff374a46f1b037951494802710)
 
 ### See also
 
