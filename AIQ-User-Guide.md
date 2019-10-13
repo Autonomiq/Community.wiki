@@ -32,10 +32,10 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 
 ---
-Feature Explanation
-i. Live Debug
-ii. Smart Retry
-iii. Smart Maintenance
-iv. Flows
-v. Scheduling
-vi. Accessing Reports
+### Feature Explanation
+- i. Live Debug
+- ii. Smart Retry
+- iii. Smart Maintenance
+- iv. Flows
+- v. Scheduling
+- vi. Accessing Reports
