@@ -1,4 +1,4 @@
-* [How to create a test suite?](https://www.google.com)
+* [[How to create a test suite?]]
 * [How to schedule a test suite?](https://www.google.com)
 * [How to execute a test suite?](https://www.google.com)
 * [How to consolidate multiple test suites?](https://www.google.com)
