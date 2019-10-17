@@ -13,5 +13,5 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 | - | - | 
 | open website | https://www.google.com/ | 
 | wait for 3 seconds | | 
-|     |    | 
-|     |    | 
+|   .   |   .   | 
+|   .   |   .   | 
