@@ -38,6 +38,8 @@ Note: **Draft content**, work in progress
 
 * [[Hit key]]
 * [[Allow Scrolling]]
+* [[Scroll up]]
+* [[Scroll down]]
 
 * [[Set screen size]]
 
