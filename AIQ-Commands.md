@@ -36,6 +36,8 @@ Note: **Draft content**, work in progress
 * [[Fill in]]
 * [[Set text]]
 
+* [[Allow Scrolling]]
+
 * [[Set screen size]]
 
 * [[Create random variable]]
