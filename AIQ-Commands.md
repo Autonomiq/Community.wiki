@@ -36,6 +36,7 @@ Note: **Draft content**, work in progress
 * [[Fill in]]
 * [[Set text]]
 
+* [[Hit key]]
 * [[Allow Scrolling]]
 
 * [[Set screen size]]
