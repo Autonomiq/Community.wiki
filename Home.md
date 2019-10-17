@@ -5,6 +5,8 @@ Welcome to the Community wiki!
 * [User Guide PDF](http://support.autonomiq.ai/assets/docs/Detailed_User_Guide.pdf)
 * [[AIQ Commands]] wiki (new draft)
 * [[AIQ User Guide]] wiki (new draft)
+* [[Release Notes]] wiki (new draft)
+
 
 ## Videos
 * [Introduction to AutonomIQ and Feature demo](https://www.youtube.com/watch?v=dMwlVaQu4Ik) (32 min)
