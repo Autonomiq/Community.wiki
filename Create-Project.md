@@ -11,7 +11,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
-\---- Provide video if you can: Done
+
 
 See video on [How to Create a Project?](https://www.loom.com/share/e222ce7a207544db9e57fb98e67db74c)
 
