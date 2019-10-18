@@ -6,6 +6,7 @@ Back to [[AIQ User Guide]] | [[Home]]
 
 * [Add a GitHub issue to KanBan](https://www.loom.com/share/fd1db93ac26b4404a04b57a6f8fc22b7)
 
+## Links
 * [List of KanBan](https://github.com/Autonomiq/CustomerSuccess/projects)
 * [JCI Kanban](https://github.com/Autonomiq/Customer/projects/3) as of writing maintained well. 
 
