@@ -8,13 +8,6 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 \---- Enter content of this article here.
 
-\---- Paragraph 1
-
-\---- Paragraph 2
-
-\---- Paragraph 3
-
-\---- Paragraph 4
 
 ---
 
