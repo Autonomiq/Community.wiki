@@ -45,3 +45,4 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 * [[Projects]]
 * [[Test Suites]]
 * [[Test Cases]]
+* [[How to use Kanban]]
