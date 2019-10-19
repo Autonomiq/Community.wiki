@@ -13,7 +13,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 
 
-See video on [How to Create a Project?](https://www.loom.com/share/e222ce7a207544db9e57fb98e67db74c)
+See video on [How to Create a Project?](https://www.youtube.com/watch?v=cwKoYae_1_0&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
 
 ### See also
 
