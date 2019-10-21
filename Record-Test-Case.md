@@ -6,7 +6,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 ## Video
-See video on [How to do something?](https://www.youtube.com/watch?v=B8j-LVJAdLY&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=6)
+See video on [How to Record Test Case?](https://www.youtube.com/watch?v=B8j-LVJAdLY&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=6)
 
 ## See also
 
