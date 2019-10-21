@@ -11,6 +11,7 @@ See video on [How to Record Test Case?](https://www.youtube.com/watch?v=B8j-LVJA
 
 ![How to Record Test Case?](https://www.youtube.com/embed/B8j-LVJAdLY?list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN)
 
+[![Alt text](https://img.youtube.com/vi/B8j-LVJAdLY/0.jpg)](https://www.youtube.com/watch?v=B8j-LVJAdLY)
 
 <iframe width="966" height="543" src="https://www.youtube.com/embed/B8j-LVJAdLY?list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
