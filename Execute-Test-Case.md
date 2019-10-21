@@ -10,7 +10,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
-See video on [How to do something?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
+See video on [How to Execute Test Case?](https://www.youtube.com/watch?v=QST4E2Sgsrw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=4)
 
 ### See also
 
