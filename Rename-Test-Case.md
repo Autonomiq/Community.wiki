@@ -9,25 +9,10 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 
 
-\---- Enter content of this article here.
+<!--  Enter content of this article here. -->
 
-\---- Paragraph 1
 
-\---- Paragraph 2
-
-\---- Paragraph 3
-
-\---- Paragraph 4
-
----
-
-\---- Provide video if you can DONE
-
-See video on [How to rename a Test Case?](https://www.loom.com/share/f1e4d5c1da8a4a9fac52a2e25939e2cb)
-
----
-
-\---- Provide links to related articles
+See video on [How to rename a Test Case?](https://www.youtube.com/watch?v=sUa-xSp9Ogc&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=6)
 
 ### See also
 
