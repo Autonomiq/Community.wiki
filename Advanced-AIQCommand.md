@@ -1,7 +1,9 @@
 
 | Instruction | Data | Note |
 | - | -   | -  |
-| open website -pdf firefox |    |   |
+| open website -Firefox |  ${URL}  |   |
+| open website -Chrome |  ${URL}  |   |
+| open website -pdf firefox |  ${URL}  |   |
 |  -        |         |        |
 |  -        |         |        |
 |  -        |         |        |
