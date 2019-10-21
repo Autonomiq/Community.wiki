@@ -6,15 +6,10 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
-\---- Enter content of this article here.
+<!--  Enter content of this article here. -->
 
----
+See video on [How to clone a Test Case?](https://www.youtube.com/watch?v=awLU19cNy_c&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=8)
 
-See video on [How to do something?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
-
----
-
-\---- Provide links to related articles
 
 ### See also
 
