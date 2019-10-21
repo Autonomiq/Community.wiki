@@ -5,6 +5,20 @@ Back to [[How to Guides]] | [[AIQ User Guide]] | [[Home]]
 Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
+
+
+
+<!--- 
+
+Un-comment this and enter content of this article here.
+- Paragraph 1
+- Paragraph 2
+- Paragraph 3
+- Paragraph 4
+
+-->
+
+
 ## Video
 See video on [How to Record Test Case?](https://www.youtube.com/watch?v=B8j-LVJAdLY&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=6)
 
