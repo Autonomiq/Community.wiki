@@ -6,11 +6,17 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
-\---- Enter content of this article here.
 
 
----
+<!--- 
 
+Un-comment this and enter content of this article here.
+- Paragraph 1
+- Paragraph 2
+- Paragraph 3
+- Paragraph 4
+
+-->
 
 
 See video on [How to Create a Project?](https://www.youtube.com/watch?v=cwKoYae_1_0&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
