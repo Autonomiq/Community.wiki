@@ -42,7 +42,8 @@ Welcome to the Community wiki!
 * - [Tutorial 3](https://www.youtube.com/watch?v=O0tahIX1xvw) (2 min)
 
 
-
+* [Introduction to AutonomIQ and Feature demo](https://www.youtube.com/watch?v=dMwlVaQu4Ik) (32 min) <br />
+* [Vision - AutonomIQ](https://www.youtube.com/watch?v=k5TXlQ76XFg) (7 min) <br />
 * Action in detail
 * - [Video 1](https://www.youtube.com/watch?v=eOnxuSNYurY) (14 min)
 * - [Video 2](https://www.youtube.com/watch?v=0DtK6UwY72w) (3 min)
