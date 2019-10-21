@@ -55,5 +55,5 @@ Note: **Draft content**, work in progress
 * [[Run loop]]
 * [[Get Today]]
 
-* [[Advanced.AIQCommand]]
+* [[Advanced AIQCommand]]
 
