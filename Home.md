@@ -9,8 +9,22 @@ Welcome to the Community wiki!
 
 
 ## Videos
-* [Introduction to AutonomIQ and Feature demo](https://www.youtube.com/watch?v=dMwlVaQu4Ik) (32 min)
-* [Vision - AutonomIQ](https://www.youtube.com/watch?v=k5TXlQ76XFg) (7 min)
+<table>
+<tr>
+<td> 
+
+[Introduction to AutonomIQ and Feature demo](https://www.youtube.com/watch?v=dMwlVaQu4Ik) (32 min) <br />
+[![Introduction to AutonomIQ and Feature demo](https://img.youtube.com/vi/dMwlVaQu4Ik/0.jpg)](https://www.youtube.com/watch?v=dMwlVaQu4Ik)
+</td>
+<td> 
+
+[Vision - AutonomIQ](https://www.youtube.com/watch?v=k5TXlQ76XFg) (7 min) <br />
+[![Vision - AutonomIQ](https://img.youtube.com/vi/k5TXlQ76XFg/0.jpg)](https://www.youtube.com/watch?v=k5TXlQ76XFg)
+</td>
+</tr>
+
+</table>
+
 * Action in detail
 * - [Video 1](https://www.youtube.com/watch?v=eOnxuSNYurY) (14 min)
 * - [Video 2](https://www.youtube.com/watch?v=0DtK6UwY72w) (3 min)
