@@ -6,7 +6,22 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
-<!--  Enter content of this article here. -->
+
+
+
+<!--- 
+
+Un-comment this and enter content of this article here.
+- Paragraph 1
+- Paragraph 2
+- Paragraph 3
+- Paragraph 4
+
+-->
+
+
+## Video
+
 
 See video on [How to clone a Test Case?](https://www.youtube.com/watch?v=awLU19cNy_c&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=8)
 
