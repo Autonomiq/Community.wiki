@@ -6,6 +6,7 @@ Welcome to the Community wiki!
 * [[AIQ Commands]] wiki (new draft)
 * [[AIQ User Guide]] wiki (new draft)
 * [[Release Notes]] wiki (new draft)
+* [[How to Guides]]
 
 
 ## Videos
