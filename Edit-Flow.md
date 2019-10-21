@@ -20,9 +20,13 @@ Un-comment this and enter content of this article here.
 -->
 
 
-See video on [How to do something?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
 
----
+
+
+## Video
+
+
+See video on [How to do something?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
 
 
 ### See also
