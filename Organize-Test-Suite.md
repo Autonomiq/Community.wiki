@@ -27,9 +27,9 @@ https://www.youtube.com/watch?v=fm7dyOxt8iw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 
 ## Video
 <!--
-See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=fm7dyOxt8iw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=22)
+See video on [How to organize Test Suite?](https://www.youtube.com/watch?v=fm7dyOxt8iw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=22)
 
-[![How to Record Test Case?](https://img.youtube.com/vi/fm7dyOxt8iw/0.jpg)](https://www.youtube.com/watch?v=fm7dyOxt8iw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=22)
+[![How to organize Test Suite?](https://img.youtube.com/vi/fm7dyOxt8iw/0.jpg)](https://www.youtube.com/watch?v=fm7dyOxt8iw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=22)
 
 -->
 
