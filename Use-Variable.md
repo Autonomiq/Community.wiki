@@ -11,11 +11,23 @@ The syntax for using a variable inside test case is ${variable_name}
 
 
 
+
+<!--
+
+-->
+
 ## Video
+<!--
+See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=xxx&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+
+[![How to Record Test Case?](https://img.youtube.com/vi/xxx/0.jpg)](https://www.youtube.com/watch?v=xxx&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+
+-->
+
 
 See video on [How to use the variable in a test case?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
 
-### See also
+## See also
 * [[Create Variable]]
 * [[Edit Test Case]]
 
