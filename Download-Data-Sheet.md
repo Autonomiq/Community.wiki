@@ -25,15 +25,11 @@ https://www.youtube.com/watch?v=VRBT8PiLzZU&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 -->
 
 ## Video
-<!>--
+
 See video on [How to download a Data Sheet on a AIQ Project?](https://www.youtube.com/watch?v=VRBT8PiLzZU&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=15)
 
 [![How to download a Data Sheet on a AIQ Project?](https://img.youtube.com/vi/VRBT8PiLzZU/0.jpg)](https://www.youtube.com/watch?v=VRBT8PiLzZU&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=15)
 
--->
-
-
-See video on [How to download Data Sheet from AutonomIQ ?](https://www.youtube.com/watch?v=VRBT8PiLzZU&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=15)
 
 
 ## See also
