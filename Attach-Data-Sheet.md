@@ -22,7 +22,7 @@ Attach Data Sheet to a Test Case in an AutonomIQ project.
 
 ## Video
 
-See video on [How to Attach Data Sheet to a Test Case ?](https://www.youtube.com/watch?v=BiInxATUE-4&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=12)
+See video on [How to attach a Data Sheet to a Test Case?](https://www.youtube.com/watch?v=BiInxATUE-4&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=12)
 
 
 ### See also
