@@ -22,13 +22,23 @@ Un-comment this and enter content of this article here.
 -->
 
 
+<!--
+
+-->
+
 ## Video
+<!--
+See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=xxx&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+
+[![How to Record Test Case?](https://img.youtube.com/vi/xxx/0.jpg)](https://www.youtube.com/watch?v=xxx&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+
+-->
 
 
 
 See video on [How to rename a Test Case?](https://www.youtube.com/watch?v=sUa-xSp9Ogc&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=6)
 
-### See also
+## See also
 
 * [[Create Test Case]]
 * [[Edit Test Case]]
