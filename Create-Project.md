@@ -27,7 +27,7 @@ See video on [How to Create a Project?](https://www.youtube.com/watch?v=cwKoYae_
 [![How to Record Test Case?](https://img.youtube.com/vi/cwKoYae_1_0/0.jpg)](https://www.youtube.com/watch?v=cwKoYae_1_0&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=6)
 
 
-### See also
+## See also
 
 * [[Create Project]]
 * [[Edit Project]]
