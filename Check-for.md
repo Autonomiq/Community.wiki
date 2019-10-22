@@ -6,4 +6,10 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
-|check for "Sanger" in "Nupedia.pdf" | |
+
+
+|  Test Step        | Test Data                 |
+|  -                | -                         |
+| Check for "Sanger" in "Nupedia.pdf" |     |
+| - |     |
+| - |     |
