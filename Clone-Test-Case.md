@@ -20,13 +20,24 @@ Un-comment this and enter content of this article here.
 -->
 
 
+
+<!--
+
+-->
+
 ## Video
+<!--
+See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=xxx&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+
+[![How to Record Test Case?](https://img.youtube.com/vi/xxx/0.jpg)](https://www.youtube.com/watch?v=xxx&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+
+-->
 
 
 See video on [How to clone a Test Case?](https://www.youtube.com/watch?v=awLU19cNy_c&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=8)
 
 
-### See also
+## See also
 
 * [[Create Test Case]]
 * [[Edit Test Case]]
