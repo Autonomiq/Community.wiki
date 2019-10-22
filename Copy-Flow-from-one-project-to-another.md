@@ -18,7 +18,7 @@ Un-comment this and enter content of this article here.
 
 ## Video
 
-See video on [Editing Copy Flow from one project to another](https://stage.loom.com/share/0385bb9291e641c5981d9bc5ee678889?utm_medium=gif)
+See video on [Copy Flow from one project to another](https://stage.loom.com/share/0385bb9291e641c5981d9bc5ee678889?utm_medium=gif)
 
 ### See also
 * [[Create Flow]]
