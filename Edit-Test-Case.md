@@ -23,6 +23,13 @@ Un-comment this and enter content of this article here.
 -->
 
 ## Video
+<!--
+See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=xxx&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+
+[![How to Record Test Case?](https://img.youtube.com/vi/xxx/0.jpg)](https://www.youtube.com/watch?v=xxx&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+
+-->
+
 
 See video on [How to edit Test Case?](https://www.loom.com/share/93eb1bb675e649d1ad4fa30bfbe5ec22)
 
