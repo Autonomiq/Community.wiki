@@ -21,7 +21,7 @@ Un-comment this and enter content of this article here.
 
 ## Video
 
-See video on [How to {do something} ?](https://www.youtube.com/watch?v=hFlqv-h8xaM&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=13)
+See video on [How to View Data Sheet ?](https://www.youtube.com/watch?v=hFlqv-h8xaM&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=13)
 
 
 
