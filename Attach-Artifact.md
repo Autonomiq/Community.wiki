@@ -25,15 +25,13 @@ https://www.youtube.com/watch?v=UV_JHoj4yBw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 -->
 
 ## Video
-<!--
+
 See video on [How to attach an Artifact to a Test Case?](https://www.youtube.com/watch?v=UV_JHoj4yBw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=19)
 
 [![How to attach an Artifact to a Test Case?](https://img.youtube.com/vi/UV_JHoj4yBw/0.jpg)](https://www.youtube.com/watch?v=UV_JHoj4yBw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=19)
 
--->
 
 
-See video on [How to {do something} ?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
 
 
 ## See also
