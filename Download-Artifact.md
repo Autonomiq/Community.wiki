@@ -26,9 +26,9 @@ https://www.youtube.com/watch?v=iGMfnc27-Qc&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 
 ## Video
 <!--
-See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=iGMfnc27-Qc&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=18)
+See video on [How to download an Artifact on AIQ Project?](https://www.youtube.com/watch?v=iGMfnc27-Qc&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=18)
 
-[![How to Record Test Case?](https://img.youtube.com/vi/iGMfnc27-Qc/0.jpg)](https://www.youtube.com/watch?v=iGMfnc27-Qc&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=18)
+[![How to download an Artifact on AIQ Project?](https://img.youtube.com/vi/iGMfnc27-Qc/0.jpg)](https://www.youtube.com/watch?v=iGMfnc27-Qc&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=18)
 
 -->
 
