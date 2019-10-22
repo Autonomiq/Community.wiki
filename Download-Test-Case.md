@@ -27,7 +27,7 @@ Un-comment this and enter content of this article here.
 See video on [How to download a Test Case?](https://www.youtube.com/watch?v=GWrBqNRFiNk&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=9)
 
 
-### See also
+## See also
 
 * [[Create Test Case]]
 * [[Edit Test Case]]
