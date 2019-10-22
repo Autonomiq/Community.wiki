@@ -31,9 +31,6 @@ See video on [How to create a Flow?](https://www.youtube.com/watch?v=_paEOi1hE6s
 
 
 
-
-See video on [How to do something?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
-
 ## See also
 * [[Create Flow]]
 * [[Use Flow]]
