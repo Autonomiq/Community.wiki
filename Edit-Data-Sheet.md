@@ -25,15 +25,10 @@ https://www.youtube.com/watch?v=0dHMMwc2VW8&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 -->
 
 ## Video
-<!>--
+
 See video on [How to edit a Data Sheet on a AIQ Project?](https://www.youtube.com/watch?v=0dHMMwc2VW8&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=14)
 
 [![How to edit a Data Sheet on a AIQ Project?](https://img.youtube.com/vi/0dHMMwc2VW8/0.jpg)](https://www.youtube.com/watch?v=0dHMMwc2VW8&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=14)
-
--->
-
-
-See video on [How to Edit Data Sheet?](https://www.youtube.com/watch?v=0dHMMwc2VW8&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=14)
 
 
 
