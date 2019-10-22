@@ -25,7 +25,8 @@ https://www.youtube.com/watch?v=uKgfthsE3-M&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 -->
 
 ## Video
-<!>--
+
+
 See video on [How to upload an Artifact to a AIQ Project?](https://www.youtube.com/watch?v=uKgfthsE3-M&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=17)
 
 [![How to upload an Artifact to a AIQ Project?](https://img.youtube.com/vi/uKgfthsE3-M/0.jpg)](https://www.youtube.com/watch?v=uKgfthsE3-M&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=17)
