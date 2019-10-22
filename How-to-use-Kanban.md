@@ -1,4 +1,4 @@
-Back to [[AIQ User Guide]] | [[Home]] 
+Back to [[How to Guides]] | [[AIQ User Guide]] | [[Home]] 
 
 ## Videos
 
