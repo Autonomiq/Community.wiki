@@ -8,6 +8,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 
 
+
 <!--- 
 
 Un-comment this and enter content of this article here.
@@ -19,7 +20,12 @@ Un-comment this and enter content of this article here.
 -->
 
 
+## Video
+
 See video on [How to Create a Project?](https://www.youtube.com/watch?v=cwKoYae_1_0&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+
+[![How to Record Test Case?](https://img.youtube.com/vi/cwKoYae_1_0/0.jpg)](https://www.youtube.com/watch?v=cwKoYae_1_0&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=6)
+
 
 ### See also
 
