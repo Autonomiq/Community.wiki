@@ -33,7 +33,7 @@ See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=xxx&list=
 
 See video on [How to edit Test Case?](https://www.loom.com/share/93eb1bb675e649d1ad4fa30bfbe5ec22)
 
-### See also
+## See also
 
 * [[Create Test Case]]
 * [[Edit Test Case]]
