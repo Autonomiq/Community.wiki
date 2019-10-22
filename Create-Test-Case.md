@@ -27,7 +27,7 @@ Un-comment this and enter content of this article here.
 
 See video on [How to create a Test Case?](https://www.loom.com/share/0b2870d1c2784f918afb65ceb03761b4)
 
-### See also
+## See also
 
 * [[Create Test Case]]
 * [[Edit Test Case]]
