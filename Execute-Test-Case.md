@@ -34,7 +34,7 @@ See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=xxx&list=
 
 See video on [How to Execute Test Case?](https://www.youtube.com/watch?v=QST4E2Sgsrw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=4)
 
-### See also
+## See also
 
 * [[Create Test Case]]
 * [[Edit Test Case]]
