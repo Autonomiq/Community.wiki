@@ -17,7 +17,6 @@ https://www.youtube.com/watch?v=MCaXzTqleJ0&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 -->
 
 ## Video
-<!>--
 See video on [How to use a variable in the Test Case?](https://www.youtube.com/watch?v=MCaXzTqleJ0&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=28)
 
 [![How to use a variable in the Test Case?](https://img.youtube.com/vi/MCaXzTqleJ0/0.jpg)](https://www.youtube.com/watch?v=MCaXzTqleJ0&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=28)
