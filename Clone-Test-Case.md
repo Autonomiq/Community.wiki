@@ -26,15 +26,17 @@ https://www.youtube.com/watch?v=awLU19cNy_c&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 -->
 
 ## Video
-<!>--
+
 See video on [How to clone a Test Case?](https://www.youtube.com/watch?v=awLU19cNy_c&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=8)
 
 [![How to clone a Test Case?](https://img.youtube.com/vi/awLU19cNy_c/0.jpg)](https://www.youtube.com/watch?v=awLU19cNy_c&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=8)
 
--->
-
+<!--
 
 See video on [How to clone a Test Case?](https://www.youtube.com/watch?v=awLU19cNy_c&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=8)
+
+-->
+
 
 
 ## See also
