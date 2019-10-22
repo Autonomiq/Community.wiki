@@ -29,6 +29,9 @@
 * [[Add Test Case to Test Suite]]
 * [[Organize Test Suite]]
 * [[Execute Test Suite]]
+
+---
+
 * [[How to use Kanban]]
 
 ---
