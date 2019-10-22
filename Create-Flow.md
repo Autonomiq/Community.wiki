@@ -24,9 +24,9 @@ https://www.youtube.com/watch?v=_paEOi1hE6s&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 
 ## Video
 <!--
-See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=_paEOi1hE6s&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=24)
+See video on [How to create a Flow?](https://www.youtube.com/watch?v=_paEOi1hE6s&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=24)
 
-[![How to Record Test Case?](https://img.youtube.com/vi/_paEOi1hE6s/0.jpg)](https://www.youtube.com/watch?v=_paEOi1hE6s&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=24)
+[![How to create a Flow?](https://img.youtube.com/vi/_paEOi1hE6s/0.jpg)](https://www.youtube.com/watch?v=_paEOi1hE6s&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=24)
 
 -->
 
