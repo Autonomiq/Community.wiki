@@ -15,6 +15,8 @@ Note: **Draft content**, work in progress
 
 * [[Verify]]
 
+* [[Check for]]
+
 * [[Switch to tab]]
 * [[Switch to alert]]
 * [[Switch to prompt]]
