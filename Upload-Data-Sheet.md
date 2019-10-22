@@ -25,17 +25,10 @@ https://www.youtube.com/watch?v=VHfZ2pb2VFY&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 -->
 
 ## Video
-<!>--
+
 See video on [How to upload a Data Sheet to AIQ Project?](https://www.youtube.com/watch?v=VHfZ2pb2VFY&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=16)
 
 [![How to upload a Data Sheet to AIQ Project?](https://img.youtube.com/vi/VHfZ2pb2VFY/0.jpg)](https://www.youtube.com/watch?v=VHfZ2pb2VFY&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=16)
-
--->
-
-
-See video on [How to upload Data Sheet to AutonomIQ?](https://www.youtube.com/watch?v=VHfZ2pb2VFY&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=16)
-
-
 
 
 ## See also
