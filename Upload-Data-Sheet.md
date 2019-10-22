@@ -21,7 +21,7 @@ Un-comment this and enter content of this article here.
 
 ## Video
 
-See video on [How to {do something} ?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
+See video on [How to upload Data Sheet to AutonomIQ?](https://www.youtube.com/watch?v=VHfZ2pb2VFY&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=16)
 
 
 
