@@ -35,8 +35,6 @@ See video on [How to create Test Suite?](https://www.youtube.com/watch?v=5B4GUSj
 
 
 
-See video on [How to {do something} ?](https://stage.loom.com/share/23c0f91f55574b9cad9a420a799fc892)
-
 
 ## See also
 
