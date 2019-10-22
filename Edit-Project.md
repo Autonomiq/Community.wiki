@@ -32,7 +32,7 @@ See video on [How to edit a Project?](https://www.youtube.com/watch?v=1F2iPojlSe
 See video on [How to edit a Project?](https://www.loom.com/share/b4c2c2ff374a46f1b037951494802710)
 -->
 
-### See also
+## See also
 
 * [[Create Project]]
 * [[Edit Project]]
