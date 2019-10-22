@@ -11,7 +11,7 @@ A variable is a value that can change, depending on conditions or on information
 
 
 <!--
-
+https://www.youtube.com/watch?v=TOZdQBfWx8E&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=27
 -->
 
 ## Video
