@@ -26,9 +26,9 @@ https://www.youtube.com/watch?v=UV_JHoj4yBw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 
 ## Video
 <!--
-See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=UV_JHoj4yBw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=19)
+See video on [How to attach an Artifact to a Test Case?](https://www.youtube.com/watch?v=UV_JHoj4yBw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=19)
 
-[![How to Record Test Case?](https://img.youtube.com/vi/UV_JHoj4yBw/0.jpg)](https://www.youtube.com/watch?v=UV_JHoj4yBw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=19)
+[![How to attach an Artifact to a Test Case?](https://img.youtube.com/vi/UV_JHoj4yBw/0.jpg)](https://www.youtube.com/watch?v=UV_JHoj4yBw&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=19)
 
 -->
 
