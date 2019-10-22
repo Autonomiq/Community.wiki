@@ -26,9 +26,9 @@ https://www.youtube.com/watch?v=SyG4CW1Ej-E&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXu
 
 ## Video
 <!--
-See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=SyG4CW1Ej-E&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+See video on [How to {DO SOMETHING} ?](https://www.youtube.com/watch?v=SyG4CW1Ej-E&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=11)
 
-[![How to Record Test Case?](https://img.youtube.com/vi/SyG4CW1Ej-E/0.jpg)](https://www.youtube.com/watch?v=SyG4CW1Ej-E&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=1)
+[![How to Record Test Case?](https://img.youtube.com/vi/SyG4CW1Ej-E/0.jpg)](https://www.youtube.com/watch?v=SyG4CW1Ej-E&list=PL56gTxqzoUKnCE5a_X1PGtozwXqiXuIhN&index=11)
 
 -->
 
