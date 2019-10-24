@@ -14,7 +14,7 @@ Note: **Draft content**, work in progress
 * [[Wait]]
 
 * [[Verify]]
-
+* [[If statement]]
 * [[Check for]]
 
 * [[Switch to tab]]
