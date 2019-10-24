@@ -30,6 +30,14 @@
 * [[Organize Test Suite]]
 * [[Execute Test Suite]]
 
+
+## See also
+
+* [User Guide HTML](http://support.autonomiq.ai/assets/docs/User_Guide.html) (V1.3)
+* [User Guide PDF](http://support.autonomiq.ai/assets/docs/Detailed_User_Guide.pdf)
+* [AutonomIQ NLP commands](https://doc.autonomiq.ai/commands/) (V1.0 - Old)
+* [More ...](http://support.autonomiq.ai/doc.html)
+
 ---
 
 * [[How to use Kanban]]
