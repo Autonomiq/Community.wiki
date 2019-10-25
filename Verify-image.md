@@ -6,8 +6,14 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
-## Verify window or pop up
-* [[Verify new pop up]]
-
 ## Verify image
-* [[Verify image]]
+
+| Test Steps  | Data | 
+| --  | -- | 
+| open website  | https://public.internal.autonomiq.ai/ | 
+| verify image of "sample.jpeg"  |  | 
+| ## next step should fail  |  | 
+| verify image of "George_Bush.jpeg"  |  | 
+| Wait 1 secs  |  | 
+|  ... | ... | 
+|  ... | ... | 
