@@ -7,6 +7,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 ---
 
 ## Verify image
+### Test Steps
 
 | Test Steps  | Data | 
 | --  | -- | 
@@ -17,3 +18,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 | Wait 1 secs  |  | 
 |  ... | ... | 
 |  ... | ... | 
+
+### Images
+* https://support.autonomiq.ai/test/img/George_Bush.jpeg
+* https://support.autonomiq.ai/test/img/sample.jpeg
