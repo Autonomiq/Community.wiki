@@ -6,6 +6,7 @@ Note: **Draft content**, work in progress
 
 ---
 
+## Commands
 * [[Open website]]
 * [[Launch website]]
 * [[Go to website]]
