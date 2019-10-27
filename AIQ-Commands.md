@@ -60,6 +60,10 @@ Note: **Draft content**, work in progress
 
 * [[Advanced AIQCommand]]
 
+## Execute script
+* [[Exec JavaScript]]
+* [[Exec Shell Script]]
+* [[Exec Python]]
 
 ## See also
 
