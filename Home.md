@@ -7,7 +7,7 @@ Welcome to the Community wiki!
 * [[AIQ User Guide]] wiki (new draft)
 * [[Release Notes]] wiki (new draft)
 * [[How to Guides]]
-
+* [[Install Recorder]] 
 
 ## Videos
 <table>
