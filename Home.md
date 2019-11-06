@@ -1,4 +1,3 @@
-[[Home]] 
 ### Welcome to the Community wiki!
 * [Support Documentation Site](http://support.autonomiq.ai/doc.html)
 * [Documentation 1](https://doc.autonomiq.ai/commands/) (Old)
