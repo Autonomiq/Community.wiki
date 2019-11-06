@@ -2,7 +2,7 @@ Back to [[How to Guides]] | [[Home]]
 
 ### How-to
 * [[Record Test Case]]
-* [Video - How to install locally](https://drive.google.com/file/d/1xH3K5h0VX1j9yL8TvGjSpyY9hK5-KSxp/view)
+* [Video - How to install locally](https://drive.google.com/file/d/1xH3K5h0VX1j9yL8TvGjSpyY9hK5-KSxp/view) ?
 * [Download Recorder_1.1.23.zip](https://support.autonomiq.ai/recorder/Recorder_1.1.23.zip)
 * [All extension downloads](https://support.autonomiq.ai/recorder/recorder.html) 
 
