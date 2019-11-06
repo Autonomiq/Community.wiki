@@ -1,4 +1,5 @@
-Welcome to the Community wiki!
+[[Home]] 
+### Welcome to the Community wiki!
 * [Support Documentation Site](http://support.autonomiq.ai/doc.html)
 * [Documentation 1](https://doc.autonomiq.ai/commands/) (Old)
 * [User Guide HTML](http://support.autonomiq.ai/assets/docs/User_Guide.html) (V1.3)
@@ -8,6 +9,7 @@ Welcome to the Community wiki!
 * [[Release Notes]] wiki (new draft)
 * [[How to Guides]]
 * [[Install Recorder]] 
+
 
 ## Videos
 <table>
