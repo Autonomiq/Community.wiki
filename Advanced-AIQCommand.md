@@ -5,9 +5,9 @@
 | open website -Chrome |  ${URL}  |   |
 | open website -pdf firefox |  ${URL}  |   |
 | {aiq statement} --ignorealert |         |        |
-| Click on ${aiq_var_name} --dynamicXpath  |         |        |
-|  -        |         |        |
-|  -        |         |        |
+| click on ${aiq_var_name} --dynamicXpath  |         |        |
+| click "LEARN HTML" --moveAndClick        |         |   NLP#709     |
+| click "Home" --moveAndClick   |         |        |
 |  -        |         |        |
 |  -        |         |        |
 |  -        |         |        |
