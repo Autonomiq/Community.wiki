@@ -11,6 +11,9 @@ Note: **Draft content**, work in progress
 * [[Launch website]]
 * [[Go to website]]
 * [[Navigate website]]
+* [[Close browser window]]
+* [[Reload webpage]]
+
 
 * [[Wait]]
 
