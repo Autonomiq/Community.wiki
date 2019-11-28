@@ -12,6 +12,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 | Test Steps  | Data | 
 | --  | -- | 
 | open website  | https://public.internal.autonomiq.ai/ | 
+| verify "Some Text" exist on page |  | 
 | verify ${job_title} before Reqd By |  | 
 |  ... | ... | 
 |  ... | ... | 
