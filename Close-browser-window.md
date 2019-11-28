@@ -21,6 +21,8 @@ Close Current Window
 Close Current Tab
 ```
 
+### Sample Test Case
+
  |  Test Step          | Test Data |
  |  -  | -         |
  | open website  | https://jsfiddle.net/gcaiq/uck1mdeL/show | 
