@@ -9,14 +9,27 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 
 
-|  Test Step          | Test Data |
-|  -  | -         |
-|  x  | x         |
-|  x  | x         |
-|  x  | x         |
-|  x  | x         |
-|  x  | x         |
-
+ |  Test Step          | Test Data |
+ |  -  | -         |
+ | open website  | https://www.google.com/ | 
+ | enter  | atlanta | 
+ | refresh page  |  | 
+ | enter  | atlanta | 
+ | refresh webpage  |  | 
+ | enter  | atlanta | 
+ | refresh web page  |  | 
+ | enter  | atlanta | 
+ | reload website  |  | 
+ | enter  | atlanta | 
+ | reload web site  |  | 
+ | enter  | atlanta | 
+ | reload site  |  | 
+ | enter  | atlanta | 
+ | reload url  |  | 
+ | enter  | atlanta | 
+ | refresh url  |  | 
+ | enter  | atlanta | 
+ | wait 1 sec | 
 
 
 
