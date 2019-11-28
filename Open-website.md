@@ -6,15 +6,27 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
+### Sample test case
 
-|  Test Step        | Test Data                 |
-|  -                | -                         |
-| open website      | https://www.google.com/   |
-| launch website    | https://www.yahoo.com/    |
-| go to website     | https://www.linkedin.com/ |
-| navigate website  | https://www.github.com/   |
-
-
+ |  Test Step        | Test Data                 |
+ |  -                | -                         |
+ | open website      | https://www.google.com/   |
+ | launch website    | https://www.yahoo.com/    |
+ | go to website     | https://www.linkedin.com/ |
+ | navigate website  | https://www.github.com/   |
+ | Open Website  | https://www.google.com/ | 
+ | open the website  | https://www.cnn.com/ | 
+ | open web site  | https://www.google.com/ | 
+ | open the web site  | https://www.cnn.com/ | 
+ | open new website  | https://www.google.com/ | 
+ | open site  | https://www.cnn.com/ | 
+ | go to the web site  | https://www.google.com/ | 
+ | open  | https://www.cnn.com/ | 
+ | open page  | https://www.google.com/ | 
+ | go  | https://www.google.com/ | 
+ | goto  | https://www.google.com/ | 
+ | show page  | https://www.cnn.com/ | 
+ | show website  | https://www.cnn.com/ | 
 
 
 ## See also
