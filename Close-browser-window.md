@@ -7,7 +7,19 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 ---
 
 
-
+```
+Close Browser Tab
+Close Window
+Close Tab
+Close This Browser Window
+Close This Browser Tab
+Close This Window
+Close This Tab
+Close Current Browser Window
+Close Current Browser Tab
+Close Current Window
+Close Current Tab
+```
 
 |  Test Step          | Test Data |
 |  -  | -         |
