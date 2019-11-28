@@ -21,17 +21,48 @@ Close Current Window
 Close Current Tab
 ```
 
-|  Test Step          | Test Data |
-|  -  | -         |
-|  x  | x         |
-|  x  | x         |
-|  x  | x         |
-|  x  | x         |
-|  x  | x         |
-
-
-
-
+ |  Test Step          | Test Data |
+ |  -  | -         |
+ | open website  | https://jsfiddle.net/gcaiq/uck1mdeL/show | 
+ | click on "Open link in New tab"  |  | 
+ | Wait 1 secs  |  | 
+ | Switch to new tab  |  | 
+ | Wait 1 secs  |  | 
+ | Close Browser Window  |  | 
+ | Wait 1 secs  |  | 
+ | open website  | https://jsfiddle.net/gcaiq/uck1mdeL/show | 
+ | Switch to first tab  |  | 
+ | Wait 1 secs  |  | 
+ | Click on "Open a Window"  |  | 
+ | Wait 1 secs  |  | 
+ | Switch to new tab  |  | 
+ | Switch to new window  |  | 
+ | Wait 1 secs  |  | 
+ | Close Browser Tab  |  | 
+ | Wait 1 secs  |  | 
+ | open website  | https://jsfiddle.net/gcaiq/uck1mdeL/show | 
+ | Click on "Open a Window"  |  | 
+ | Wait 1 secs  |  | 
+ | Switch to new window  |  | 
+ | Wait 1 secs  |  | 
+ | Close Window  |  | 
+ | open website  | https://jsfiddle.net/gcaiq/uck1mdeL/show | 
+ | Click on "Open a Window"  |  | 
+ | Switch to new window  |  | 
+ | Close Tab  |  | 
+ | open website  | https://jsfiddle.net/gcaiq/uck1mdeL/show | 
+ | Click on "Open a Window"  |  | 
+ | Switch to new window  |  | 
+ | Close Browser Tab  |  | 
+ | open website  | https://jsfiddle.net/gcaiq/uck1mdeL/show | 
+ | Click on "Open a Window"  |  | 
+ | Switch to new window  |  | 
+ | Close Current Browser Tab  |  | 
+ | open website  | https://jsfiddle.net/gcaiq/uck1mdeL/show | 
+ | Click on "Open a Window"  |  | 
+ | Switch to new window  |  | 
+ | Close This Browser Tab  |  | 
+ | open website  | https://jsfiddle.net/gcaiq/uck1mdeL/show | 
 
 
 
