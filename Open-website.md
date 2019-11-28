@@ -25,8 +25,6 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
  | open page  | https://www.google.com/ | 
  | go  | https://www.google.com/ | 
  | goto  | https://www.google.com/ | 
- | show page  | https://www.cnn.com/ | 
- | show website  | https://www.cnn.com/ | 
 
 
 ## See also
