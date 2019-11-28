@@ -10,12 +10,14 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 | Test Step | Test Data | 
 |  - |  - | 
-| Click on _css{"#submit"} |  | 
 | Click on "Submit" |  | 
+| Click on _css{"#submit"} |  | 
 | Click on _xpath{ "//*[@id='submit']" } |  | 
 | Click on {xpath: "//input[@id='submit']" } |  | 
-| Press at _css{"#submit"} |  | 
+| Click on "Login" before "some text" |  | 
+| Click on _css{"#login"} after ${lable_user_id} |  | 
 | Press at "Submit" |  | 
+| Press at _css{"#submit"} |  | 
 | Press at _xpath{ "//*[@id='submit']" } |  | 
 | Press at {xpath: "//input[@id='submit']" } |  | 
 
