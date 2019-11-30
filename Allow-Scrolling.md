@@ -6,6 +6,8 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
+When we do hover we freeze the scrolling.
+The freeze continue till it goes to next page or till we allow scrolling explicitly.
 
 ### Example
 
