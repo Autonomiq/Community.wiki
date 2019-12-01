@@ -44,6 +44,8 @@ Back to [[Home]]
 * [[AIQ User Guide]] wiki (new draft)
 * [[Release Notes]] wiki (new draft)
 * [[How to Guides]]
+* [[Compare two environments]]
+
 
 ---
 
