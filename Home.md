@@ -9,6 +9,8 @@
 * [[Release Notes]] wiki (new draft)
 * [[How to Guides]]
 * [[Install Recorder]] 
+* [Application Releases](https://support.autonomiq.ai/releases.html)
+* [Jenkins Releases](https://support.autonomiq.ai/releases.html)
 
 
 ## Videos
