@@ -6,6 +6,32 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
+| Test Steps  | Test Data |
+| -  | - |
+| open website  | https://www.google.com/ |
+| Save it as date_from_screen  | {Today - 1{mm}, yyyy/MM/dd} |
+| Enter text  | ${date_from_screen} |
+| _xl{IF(TEXT(TODAY(),"yyyy/mm/dd") > ${date_from_screen}, "before today", "today or future") } as var_when_date  |  |
+| Enter text  | ${var_when_date} |
+| ## another test  |  |
+| Save it as date_from_screen  | {Today + 1{dd}, yyyy/MM/dd} |
+| Enter text  | ${date_from_screen} |
+| _xl{IF(TEXT(TODAY(),"yyyy/mm/dd") > ${date_from_screen}, "before today", "today or future") } as var_when_date  |  |
+| Enter text  | ${var_when_date} |
+| ## another test  |  |
+| Save it as date_from_screen  | {Today - 1{yy}, yyyy/MM/dd} |
+| Enter text  | ${date_from_screen} |
+| _xl{IF(TEXT(TODAY(),"yyyy/mm/dd") > ${date_from_screen}, "before today", "today or future") } as var_when_date  |  |
+| Enter text  | ${var_when_date} |
+| ## another test  |  |
+| Save it as date_from_screen  | {Today, yyyy/MM/dd} |
+| Enter text  | ${date_from_screen} |
+| _xl{IF(TEXT(TODAY(),"yyyy/mm/dd") > ${date_from_screen}, "before today", "today or future") } as var_when_date  |  |
+| Enter text  | ${var_when_date} |
+| ...  | ... |
+
+
+
 ## Examples
 
 * [[Compare dates]]
