@@ -8,9 +8,10 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ## Examples
 
-* [[Compare Dates]]
+* [[Compare dates]]
 
 ## See also
+* [[Excel functions]]
 * [[Get Today]]
 * [User Guide HTML](https://support.autonomiq.ai/assets/docs/User_Guide.html) (V1.3)
 * [User Guide PDF](https://support.autonomiq.ai/assets/docs/Detailed_User_Guide.pdf)
