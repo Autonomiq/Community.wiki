@@ -63,6 +63,8 @@ Note: **Draft content**, work in progress
 
 * [[Advanced AIQCommand]]
 
+* [[Excel functions]]
+
 ## Execute script
 * [[Exec JavaScript]]
 * [[Exec Shell Script]]
