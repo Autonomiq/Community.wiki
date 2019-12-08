@@ -2,7 +2,7 @@
 * [Support Documentation Site](https://support.autonomiq.ai/doc.html)
 * [Release Notes 5.1](https://support.autonomiq.ai/assets/docs/Release_Notes_5.1.pdf)
 * [Documentation 1](https://doc.autonomiq.ai/commands/) (Old)
-* [User Guide HTML](https://support.autonomiq.ai/assets/docs/User_Guide.html) (V1.3)
+* [User Guide HTML](https://support.autonomiq.ai/user_guide/1.3/) (V1.3)
 * [User Guide PDF](https://support.autonomiq.ai/assets/docs/Detailed_User_Guide.pdf)
 * [[AIQ Commands]] wiki (new draft)
 * [[AIQ User Guide]] wiki (new draft)
