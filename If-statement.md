@@ -18,7 +18,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ## See also
 
-* [User Guide HTML](http://support.autonomiq.ai/assets/docs/User_Guide.html) (V1.3)
+* [User Guide HTML](https://support.autonomiq.ai/user_guide/1.3/) (V1.3)
 * [User Guide PDF](http://support.autonomiq.ai/assets/docs/Detailed_User_Guide.pdf)
 * [AutonomIQ NLP commands](https://doc.autonomiq.ai/commands/) (V1.0 - Old)
 * [More ...](http://support.autonomiq.ai/doc.html)
