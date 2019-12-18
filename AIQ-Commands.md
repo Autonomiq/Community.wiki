@@ -13,6 +13,7 @@ Note: **Draft content**, work in progress
 * [[Navigate website]]
 * [[Close browser window]]
 * [[Reload webpage]]
+* [[NLP Command List]]
 
 
 * [[Wait]]
