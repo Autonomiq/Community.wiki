@@ -13,7 +13,6 @@ Note: **Draft content**, work in progress
 * [[Navigate website]]
 * [[Close browser window]]
 * [[Reload webpage]]
-* [[NLP Command List]]
 
 
 * [[Wait]]
@@ -81,3 +80,4 @@ Note: **Draft content**, work in progress
 * [[AIQ User Guide]] wiki (new draft)
 * [[Release Notes]] wiki (new draft)
 * [[How to Guides]]
+* [[NLP Command List]]
