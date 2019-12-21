@@ -19,7 +19,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
   9. Begin script _py with ${input_var}
  10. Choose _css("[selector]")
  11. Choose [text]
- 12. Choose {xpath: "[address]"}
+ 12. Choose _xpath{"[address]"}
  13. Click _css("[selector]")
  14. Click {xpath: "[address]"}
  15. Click on radio next to [text]
@@ -29,7 +29,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
  19. End script save as ${output_var_name}
  20. Enter text in _css("[selector]")
  21. Enter text in [text]
- 22. Enter text in {xpath: "[address]"}
+ 22. Enter text in _xpath{"[address]"}
  23. Exec _js{[script]} with ${input_var} returning ${output_var}
  24. Exec _py{[script]} with ${input_var} returning ${output_var}
  25. Exec _sh{[script]} with ${input_var} returning ${output_var}
@@ -43,13 +43,13 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
  33. Hover on {xpath: "[address]"}
  34. Hover over _css("[selector]")
  35. Hover over [text]
- 36. Hover over {xpath: "[address]"}
+ 36. Hover over _xpath{"[address]"}
  37. Launch website
  38. Market:
  39. Navigate website
  40. Open website
  41. Press _css("[selector]")
- 42. Press {xpath: "[address]"}
+ 42. Press _xpath{"[address]"}
  43. Press on radio next to [text]
  44. Run ${flow name} for [number] times
  45. Run ${flow name} for all rows
@@ -61,7 +61,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
  51. Set screen/window size - [width] * [height]
  52. Set text in _css("[selector]")
  53. Set text in [text]
- 54. Set text in {xpath: "[address]"}
+ 54. Set text in _xpath{"[address]"}
  55. Switch to 2nd tab
  56. Switch to 2nd window
  57. Switch to 3rd tab
@@ -87,7 +87,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
  77. Switch to prompt and click on stay
  78. Type in text in _css("[selector]")
  79. Type in text in [text]
- 80. Type in text in {xpath: "[address]"}
+ 80. Type in text in _xpath{"[address]"}
  81. Upload file to _css("[selector]")
  82. Upload file to [text]
  83. Upload file to {xpath: "[address]"}
@@ -108,24 +108,24 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
  98. Verify _css("[selector]") is not visible
  99. Verify _css("[selector]") is visible
 100. Verify [text] is on the page
-101. Verify {xpath: "[address]"} begins with [text] or begins with [text]
-102. Verify {xpath: "[address]"} begins with [text] or ends with [text]
-103. Verify {xpath: "[address]"} begins with [text]
-104. Verify {xpath: "[address]"} contains [text] or begins with [text]
-105. Verify {xpath: "[address]"} contains [text] or contains [text]
-106. Verify {xpath: "[address]"} contains [text] or ends with [text]
-107. Verify {xpath: "[address]"} contains [text]
+101. Verify _xpath{"[address]"} begins with [text] or begins with [text]
+102. Verify _xpath{"[address]"} begins with [text] or ends with [text]
+103. Verify _xpath{"[address]"} begins with [text]
+104. Verify _xpath{"[address]"} contains [text] or begins with [text]
+105. Verify _xpath{"[address]"} contains [text] or contains [text]
+106. Verify _xpath{"[address]"} contains [text] or ends with [text]
+107. Verify _xpath{"[address]"} contains [text]
 108. Verify {xpath: "[address]"} ends with [text] or ends with [text]
 109. Verify {xpath: "[address]"} ends with [text]
-110. Verify {xpath: "[address]"} is {xpath: "[address]"}
-111. Verify {xpath: "[address]"} is {xpath: “[address]"}
-112. Verify {xpath: "[address]"} background-color is #ffffff 
-113. Verify {xpath: "[address]"} color is #e01719
-114. Verify {xpath: "[address]"} font-size 26px
-115. Verify {xpath: "[address]"} is disabled
-116. Verify {xpath: "[address]"} is enabled
-117. Verify {xpath: "[address]"} is not visible
-118. Verify {xpath: "[address]"} is visible
+110. Verify _xpath{"[address]"} is {xpath: "[address]"}
+111. Verify {xpath: "[address]"} is _xpath{“[address]"}
+112. Verify _xpath{"[address]"} background-color is #ffffff 
+113. Verify _xpath{"[address]"} color is #e01719
+114. Verify _xpath{"[address]"} font-size 26px
+115. Verify _xpath{"[address]"} is disabled
+116. Verify _xpath{"[address]"} is enabled
+117. Verify _xpath{"[address]"} is not visible
+118. Verify _xpath{"[address]"} is visible
 119. Verify alert is exists
 120. Verify pop up is exists
 121. Verify tab is exists
