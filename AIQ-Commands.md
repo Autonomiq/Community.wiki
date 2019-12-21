@@ -5,6 +5,8 @@ Back to [[Home]]
 Note: **Draft content**, work in progress
 
 ---
+## Command List
+* [[NLP Command List]]
 
 ## Commands
 * [[Open website]]
