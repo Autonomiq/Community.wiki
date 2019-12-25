@@ -1,16 +1,16 @@
 
-| Instruction | Data | Note |
-| -           | -    | -    |
-| open website -Firefox          |  ${URL}           |   |
-| open website -Chrome           |  ${URL}           |   |
-| open website -pdf firefox      |  ${URL}           | NLP#692 |
-| {aiq statement}   --ignorealert     |              |   |
-| Enter on "Search" --noscroll        | some text    |   |
-| click "Home"      --moveAndClick    |              |   |
-| click on ${aiq_var_name} --dynamicXpath  |         |   |
-| click "LEARN HTML"       --moveAndClick  |         | NLP#709 |
-| get table row count as var_row_count     |         |   |
-|  -        |         |        |
+| Instruction | Data | Note      |
+| -           | -    | -         |
+| open website -Firefox          |  ${URL}             |   |
+| open website -Chrome           |  ${URL}             |   |
+| open website -pdf firefox      |  ${URL}             | NLP#692 |
+| {aiq statement}   --ignorealert     |                |   |
+| Enter on "Search" --noscroll        | some text      |   |
+| click "Home"      --moveAndClick    |                |   |
+| click on ${aiq_var_name} --dynamicXpath    |         |   |
+| click "LEARN HTML"       --moveAndClick    |         | NLP#709 |
+| get table row count as var_row_count       |         |   |
+| verify ${var_store} is exists --timeout 30 |         |   |
 |  -        |         |        |
 |  -        |         |        |
 |  -        |         |        |
