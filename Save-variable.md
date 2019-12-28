@@ -31,6 +31,19 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 | ... | ... |
 
 
+### Save text to a variable when typing in to a text field
+
+| Test Steps | Data |
+| - | - |
+| open website | https://www.google.com/search?q=usa+time |
+| Enter text in "search" and save it as my_var_place | London | |
+| Wait 1 secs | |
+| Enter|Paris | |
+| Wait 1 secs | |
+| Enter|${my_var_place} | |
+| Wait 1 secs | |
+| ... | ... |
+| ... | ... |
 
 
 
