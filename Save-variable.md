@@ -23,7 +23,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 | Test Steps | Data |
 | - | - |
 | open website | https://www.google.com/ |
-| Enter	| Atlana |
+| Enter	| Atlanta |
 | Hit enter | |
 | Save _xpath{ "//*[@title='Search']" } as from_google_input |
 | Wait 1 sec | |
