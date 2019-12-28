@@ -8,7 +8,8 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ## Examples
 
-* [[Compare Dates]]
+* [[How to compare Dates]]
+* [[How to compare Numbers]]
 
 ## See also
 * [[Get Today]]
