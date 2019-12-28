@@ -35,12 +35,12 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 | Test Steps | Data |
 | - | - |
-| open website | https://www.google.com/search?q=usa+time |
-| Enter text in "search" and save it as my_var_place | London | |
-| Wait 1 secs | |
-| Enter|Paris | |
-| Wait 1 secs | |
+| open website | https://www.google.com/search?q=usa+time | |
+| Enter text and save it as my_var_place | London |
+| Enter text in "search" and save it as my_other_place | Paris |
 | Enter|${my_var_place} | |
+| Wait 1 secs | |
+| Enter|${my_other_place} | |
 | Wait 1 secs | |
 | ... | ... |
 | ... | ... |
