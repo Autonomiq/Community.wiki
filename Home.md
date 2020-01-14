@@ -8,7 +8,7 @@
 * [[AIQ User Guide]] wiki (new draft)
 * [[Release Notes]] wiki (new draft)
 * [[How to Guides]]
-* [[Install Recorder]] 
+* [[Install AIQ Recorder]] 
 * [Application Releases](https://support.autonomiq.ai/releases.html)
 * [Jenkins Releases](https://support.autonomiq.ai/releases.html)
 
