@@ -49,10 +49,11 @@ As of today (11/24/2018), expected result is (11/24/2019)
 
 
 
-* [[Compare dates]]
 
 ## See also
+* [[How to compare Dates]]
 * [[Excel functions]]
+* [[Get Today]]
 * [User Guide HTML](https://support.autonomiq.ai/assets/docs/User_Guide.html) (V1.3)
 * [User Guide PDF](https://support.autonomiq.ai/assets/docs/Detailed_User_Guide.pdf)
 * [AutonomIQ NLP commands](https://doc.autonomiq.ai/commands/) (V1.0 - Old)
