@@ -6,6 +6,8 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
+## Examples
+
 | Test Steps  | Test Data |
 | -  | - |
 | open website | https://www.google.com/search?q=usa+time |
@@ -34,11 +36,11 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 
 
-## Examples
 
-* [[How to compare Dates]]
+
 
 ## See also
+* [[How to compare Dates]]
 * [[Excel functions]]
 * [[Get Today]]
 * [User Guide HTML](https://support.autonomiq.ai/assets/docs/User_Guide.html) (V1.3)
