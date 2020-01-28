@@ -51,7 +51,10 @@ As of today (11/24/2018), expected result is (11/24/2019)
 
 
 ## See also
+
+
 * [[How to compare Dates]]
+* [[How to compare Numbers]]
 * [[Excel functions]]
 * [[Get Today]]
 * [User Guide HTML](https://support.autonomiq.ai/assets/docs/User_Guide.html) (V1.3)
