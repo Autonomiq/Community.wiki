@@ -6,6 +6,8 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
+## Examples
+
 | Test Steps  | Test Data |
 | -  | - |
 | open website  | https://www.google.com/ |
@@ -32,13 +34,12 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 
 
-## Examples
-
-* [[Compare dates]]
-
 ## See also
+
+* [[How to compare Numbers]]
 * [[Excel functions]]
 * [[Get Today]]
+
 * [User Guide HTML](https://support.autonomiq.ai/assets/docs/User_Guide.html) (V1.3)
 * [User Guide PDF](https://support.autonomiq.ai/assets/docs/Detailed_User_Guide.pdf)
 * [AutonomIQ NLP commands](https://doc.autonomiq.ai/commands/) (V1.0 - Old)
