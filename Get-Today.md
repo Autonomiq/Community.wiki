@@ -6,7 +6,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
 
-
+## Examples
 
 
   {Today, dd/mm/yy}
@@ -47,7 +47,7 @@ As of today (11/24/2018), expected result is (11/24/2019)
 
 
 
-## Examples
+
 
 * [[Compare dates]]
 
