@@ -22,3 +22,16 @@ Verify name/placeholder/data-toggle/value/class/type/any-attr of {xpath: "xpath"
 | ...  | ... | 
 | ...  | ... | 
 | ...  | ... | 
+
+
+| Test Step 	| Test Data	 |   
+| --  | -- | 
+| open website 	| https://login.salesforce.com/	 |  
+| verify class {"xpath": "//*[@id='username']"} is "input r4 wide mb16 mt8 username" 		 |  | 
+| verify name {"xpath": "//*[@id='username']"} is username 		 |  | 
+| verify type {"xpath": "//*[@id='username']"} is email 		 |  | 
+| verify value {"xpath": "//*[@id='Login']"} is "Log In" 		 |  | 
+| verify {"for": "//*[@id='login_form']/div[3]/label"} is "rememberUn" 	 |  | 
+| ...  | ... | 
+| ...  | ... | 
+| ...  | ... | 
