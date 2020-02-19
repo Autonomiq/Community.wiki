@@ -67,10 +67,13 @@ Note: **Draft content**, work in progress
 
 * [[Excel functions]]
 
+* [[REST API call]]
+
 ## Execute script
 * [[Exec JavaScript]]
 * [[Exec Shell Script]]
 * [[Exec Python]]
+
 
 ## See also
 
