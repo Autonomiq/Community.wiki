@@ -5,8 +5,9 @@ Back to [[AIQ Commands]] | [[Home]]
 Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
+## Sample API Call
 
-## Sample REST API Call
+### Sample 1 - POST Call
 
 |  Test Step          | Test Data |
 |  -                  | -         |
@@ -15,10 +16,27 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 |  Enter Search      |    ${post_response}       |
 |  save _api{GET(CURL("POST", "https://reqbin.com/echo/post/json", "{'login':'login','password':'password'}"), "success")} as post_response_success |           |
 |  Enter Search      |    ${post_response_success}       |
-|  wait for 1 secs    |           |
+|  wait for 1 secs   |           |
+|  ...               | ...       |
+|  ...               | ...       |
 
 
+### Sample 2 - POST Call
 
+|  Test Step          | Test Data |
+|  -                  | -         |
+|  open website   |      https://www.google.com/     |
+|  save _api{CURL("POST", ${jsonplaceholder_url}, ${jsonplaceholder_body})} as jsonplaceholder_response   |     |
+|  Enter Search      |    ${jsonplaceholder_response}      |
+|  wait for 1 secs   |           |
+|  ...               | ...       |
+|  ...               | ...       |
+
+
+```
+jsonplaceholder_url = https://jsonplaceholder.typicode.com/posts
+jsonplaceholder_body = {"userId": 1, "title": "foo", "body": "bar"}
+```
 
 ## See also
 
