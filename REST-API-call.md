@@ -5,6 +5,31 @@ Back to [[AIQ Commands]] | [[Home]]
 Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ---
+## Syntax
+### GET API Call
+
+```
+save _api{CURL("GET", end_point_url)} as var_response_body
+```
+
+### POST API Call
+
+```
+save _api{CURL("POST", end_point_url, request_body)} as var_response_body
+```
+
+### POST API Call with header 
+
+```
+save _api{CURL("POST", request_header, request_body, end_point_url)} as var_response_body
+```
+
+### PUT API Call
+
+```
+save _api{CURL("PUT", end_point_url, request_body)} as var_response_body
+```
+
 ## Sample API Call
 
 ### Sample 1 - POST Call
