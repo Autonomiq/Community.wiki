@@ -30,7 +30,7 @@ save _api{CURL("POST", request_header, request_body, end_point_url)} as var_resp
 save _api{CURL("PUT", end_point_url, request_body)} as var_response_body
 ```
 
-## Sample API Call
+## Sample API Call Test Cases
 
 ### Sample 1 - POST Call
 
