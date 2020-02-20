@@ -21,7 +21,12 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 |  ...               | ...       |
 
 
-### Sample 2 - POST Call
+### Sample 2 - POST Call with variables
+
+```
+jsonplaceholder_url = https://jsonplaceholder.typicode.com/posts
+jsonplaceholder_body = {"userId": 1, "title": "foo", "body": "bar"}
+```
 
 |  Test Step          | Test Data |
 |  -                  | -         |
@@ -33,10 +38,24 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 |  ...               | ...       |
 
 
+### Sample 3 - POST Call with headers
+
+
 ```
 jsonplaceholder_url = https://jsonplaceholder.typicode.com/posts
 jsonplaceholder_body = {"userId": 1, "title": "foo", "body": "bar"}
+jsonplaceholder_headers = { "Content-type": "application/json; charset=UTF-8" }
 ```
+
+|  Test Step          | Test Data |
+|  -                  | -         |
+|  open website   |      https://www.google.com/     |
+|  save _api{CURL("POST", ${jsonplaceholder_headers}, ${jsonplaceholder_body}, ${jsonplaceholder_url} )} as jsonplaceholder_response  |     |
+|  Enter Search      |    ${jsonplaceholder_response}      |
+|  wait for 1 secs   |           |
+|  ...               | ...       |
+|  ...               | ...       |
+
 
 ## See also
 
