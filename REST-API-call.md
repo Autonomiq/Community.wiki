@@ -40,6 +40,7 @@ jsonplaceholder_body = {"userId": 1, "title": "foo", "body": "bar"}
 
 ### Sample 3 - POST Call with headers
 
+* Please note the change in position of URL parameter. 
 
 ```
 jsonplaceholder_url = https://jsonplaceholder.typicode.com/posts
