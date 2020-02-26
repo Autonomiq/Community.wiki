@@ -58,7 +58,7 @@ _xl{ DAYS( ${date1}. ${date2} ) } as date_diff
 
 ### Excel functions with numbers
 ```
-_xl{ "$" & SUM("$18", "$12") } as var_sum
+_xl{ "$" & SUM( "$18", "$12" ) } as var_sum
 _xl{ CEILING( ${var_float}, 1) } as var_float_ceil
 _xl{ FLOOR( ${var_float} ) } as var_float_floor
 _xl{ MAXA( "1", "2", "3", "4", "5")} as var_max
