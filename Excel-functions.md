@@ -46,9 +46,9 @@ _xl{ ${table_count} < 20 } as condition
 
 ### Dates
 ```
-_xl{ TEXT(TODAY(), "mm/dd/yyyy" ) } as var_date
-_xl{ TEXT(TODAY(), "mmm-ddd" ) } as var_date2
-_xl{ TEXT(TODAY(), "mmmm dddd" ) } as var_date3
+_xl{ TEXT( TODAY(), "mm/dd/yyyy" ) } as var_date
+_xl{ TEXT( TODAY(), "mmm-ddd" ) } as var_date2
+_xl{ TEXT( TODAY(), "mmmm dddd" ) } as var_date3
 ```
 
 ### Days between Dates
