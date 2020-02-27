@@ -49,11 +49,12 @@ _xl{ ${table_count} < 20 } as condition
 _xl{ TEXT( TODAY(), "mm/dd/yyyy" ) } as var_date
 _xl{ TEXT( TODAY(), "mmm-ddd" ) } as var_date2
 _xl{ TEXT( TODAY(), "mmmm dddd" ) } as var_date3
+_xl{ TEXT( DATE( 2020, 1, 20 ), "yyyy-mm-dd" ) } as var_date4
 ```
 
 ### Days between Dates
 ```
-_xl{ DAYS( ${date1}. ${date2} ) } as date_diff
+_xl{ DAYS( DATE( 2020, 2, 20 ), DATE( 2020, 1, 20 ) ) } as date_diff
 ```
 
 ### Excel functions with numbers
