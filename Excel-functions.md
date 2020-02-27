@@ -69,6 +69,11 @@ _xl{ SMALL( [ "1", "2", "3", "4", "5" ], 3 ) } as var_small
 ### Excel functions with string
 ```
 _xl{ TRIM( "      string with space       " ) } as var_str_trim
+_xl{ LEFT("abcd", 2) } as var_left
+_xl{ RIGHT("abcd", 2) } as var_right
+_xl{ LEN("abcd") } as var_len
+_xl{ FIND("y", "xyz") } as var_pos
+_xl{ REPT("abcd", 4) } as var_rept
 _xl{ SUBSTITUTE( "test test", "test", "testing" ) } as var_str_sub
 _xl{ SPLIT( "111-222-333", "-" ) } as var_str_split
 _xl{ REGEXMATCH( "https://test.com?params=testing", "https://test.com?" ) } as var_str_regex_match
