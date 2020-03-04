@@ -7,9 +7,6 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 ---
 
 ## Statement
-* aa
-* bb
-* cc
 
 ## Example
 
@@ -50,11 +47,23 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 | wait 1 sec | |
 
 ### Artifact 
+#### example1.js
+```javascript
+
+var msg = "Hello World";
+return msg
+```
+#### example2.js
+```javascript
+var first_name = aiq_1;
+var last_name = aiq_2;
+
+var fullname = first_name + " " + last_name;
+return fullname;
+```
 
 
 ## See also
-* [[Home]]
-* [[Home]]
 * [[Home]]
 
 
