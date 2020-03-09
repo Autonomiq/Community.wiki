@@ -24,11 +24,11 @@ And variable ` ${var_page_update}  ` act like output variable from the flow.
 | Step | Data |
 | - | - |
 | open website | http://google.com |
-| enter text | ${var_city}
+| _xl{${var_city} & " - Wikipedia"} as var_city_wiki | |
+| enter text | ${var_city_wiki}
 | hit enter | |
 | wait 5 sec | |
-| _xl{${var_city} & " - Wikipedia"} as var_city_wiki_link | |
-| click on ${var_city_wiki_link} | |
+| click on ${var_city_wiki} | |
 | Wait 2 sec | |
 | Save _css{"#footer-info-lastmod"} as var_page_update | |
 | open website | http://google.com |
