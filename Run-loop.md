@@ -11,8 +11,8 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 ##   using for loop
 
-    run ${block name} for [number] times
-    run ${block name} for all rows
+    run ${block_or_flow_name} for [number] times
+    run ${block_or_flow_name} for all rows
 
 ###  usage 1
 
@@ -24,6 +24,8 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 
 This command is useful when user should check same action but multiple time at one time This will shorten the length of test step obviously
 
+### Example
+* [[Get Wiki Page Time]]
 
 
 ## See also
