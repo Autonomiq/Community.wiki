@@ -25,7 +25,7 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 This command is useful when user should check same action but multiple time at one time This will shorten the length of test step obviously
 
 ### Example
-* [[Get Wiki Page Time]]
+* [[Get Wiki Page Time]] - Pass variables
 
 
 ## See also
