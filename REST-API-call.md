@@ -83,6 +83,20 @@ jsonplaceholder_headers = { "Content-type": "application/json; charset=UTF-8" }
 |  ...               | ...       |
 
 
+### Sample 5 - POST Call passing variable data and extract result info
+
+|  Test Step          | Test Data |
+|  -                  | -         |
+| open website | https://www.google.com/ |
+| save it as post_emp_url | http://dummy.restapiexample.com/api/v1/create |
+| save it as post_emp_json_data | {"name":"test","salary":"123","age":"23"} |
+| save _api{CURL("POST", ${post_emp_url}, ${post_emp_json_data})} as post_emp_response | |
+| Enter Search | ${post_emp_response.data.id} |
+| wait 5 sec | |
+|  ...               | ...       |
+|  ...               | ...       |
+
+
 ## See also
 
 * [[AIQ Commands]] wiki (new draft)
