@@ -112,6 +112,7 @@ Response body is empty for this request
 
 
 ## See also
+* [[Create Test Case API]]
 * [[AIQ Commands]]
 * [[NLP Command List]]
 * [[How to Guides]]
