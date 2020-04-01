@@ -6,6 +6,7 @@
 * [User Guide PDF](https://support.autonomiq.ai/assets/docs/Detailed_User_Guide.pdf)
 * [[AIQ Commands]] wiki (new draft)
 * [[AIQ User Guide]] wiki (new draft)
+* [[AIQ API Guide]] wiki (new draft)
 * [[Release Notes]] wiki (new draft)
 * [[How to Guides]]
 * [[Install AIQ Recorder]] 
