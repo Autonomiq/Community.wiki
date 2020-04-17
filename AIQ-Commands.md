@@ -74,6 +74,8 @@ Note: **Draft content**, work in progress
 * [[Exec Shell Script]]
 * [[Exec Python]]
 
+## Action on XY coordinate of CANVAS and IMAGE
+* [[Action on XY]]
 
 ## See also
 
