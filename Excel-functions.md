@@ -85,6 +85,9 @@ _xl{ REGEXREPLACE( "test1 test2 test test", "test[0-9]", "test_with_number" ) } 
 
 * [[How to compare Dates]]
 * [[How to compare Numbers]]
+* [[Excel EOMONTH and EDATE functions]]
+
+
 
 ## See also
 * [[Get Today]]
