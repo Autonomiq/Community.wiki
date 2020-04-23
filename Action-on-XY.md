@@ -8,6 +8,15 @@ Note: **Draft content**, work in progress, not yet reviewed or verified.
 ## Summary
 This provide an ability to do an action at a specific XY coordinate of a HTML element on a page.
 
+```
+Click on _xy{20, 30} of _css{#some_html_node_id}
+
+Hover on _xy{20, 30} of _xpath{//img[@id='some_html_node_id']}
+
+Double Click on _xy{20, 30} of "Photo of Eiffel Tower”
+```
+
+
 
 ## Examples
 
